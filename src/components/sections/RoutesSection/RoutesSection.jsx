@@ -1,8 +1,12 @@
+import { useState } from 'react';
 import { ROUTES_SECTION_CONTENT } from '@/constants';
 import { getImageAsset } from '@/utils/assets.js';
+import RouteModal from './RouteModal.jsx';
 import './RoutesSection.css';
 
 function RoutesSection() {
+  const [selectedRoute, setSelectedRoute] = useState(null);
+
   return (
     <section className="routes" aria-labelledby="routes-heading">
       <div className="routes__inner">
@@ -38,14 +42,20 @@ function RoutesSection() {
                     />
                   )}
                 </div>
-                <a className="routes__card-link" href={route.href}>
+                <button
+                  type="button"
+                  className="routes__card-link"
+                  onClick={() => setSelectedRoute(route)}
+                >
                   {ROUTES_SECTION_CONTENT.cardActionLabel}
-                </a>
+                </button>
               </article>
             );
           })}
         </div>
       </div>
+
+      <RouteModal route={selectedRoute} onClose={() => setSelectedRoute(null)} />
     </section>
   );
 }

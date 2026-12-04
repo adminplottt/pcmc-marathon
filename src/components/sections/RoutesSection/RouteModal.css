@@ -1,0 +1,143 @@
+.route-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.route-modal__card {
+  position: relative;
+  width: min(590px, 100%);
+  min-height: 487px;
+  padding: 26px 22px 24px;
+  background: #08205c;
+  border-radius: 4px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.route-modal__close {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #08205c;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: #08205c;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.route-modal__close:hover {
+  transform: scale(1.06);
+  background: #f3f6fb;
+}
+
+.route-modal__media {
+  width: 100%;
+  height: 361px;
+  background: var(--color-white);
+  overflow: hidden;
+}
+
+.route-modal__img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.route-modal__details {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.route-modal__col {
+  display: flex;
+  flex-direction: column;
+}
+
+.route-modal__col--right {
+  min-width: 174px;
+}
+
+.route-modal__heading {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+  color: var(--color-white);
+}
+
+.route-modal__heading--location {
+  text-transform: capitalize;
+}
+
+.route-modal__subtext {
+  margin-top: 5px;
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: var(--color-white);
+}
+
+@media (max-width: 640px) {
+  .route-modal__card {
+    min-height: auto;
+    padding: 18px 14px 20px;
+  }
+
+  .route-modal__close {
+    top: -10px;
+    right: -10px;
+  }
+
+  .route-modal__media {
+    height: auto;
+    aspect-ratio: 546 / 361;
+  }
+
+  .route-modal__details {
+    margin-top: 14px;
+    gap: 12px;
+  }
+
+  .route-modal__col--right {
+    min-width: 0;
+    text-align: right;
+  }
+
+  .route-modal__heading,
+  .route-modal__subtext {
+    font-size: 18px;
+    line-height: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .route-modal__details {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .route-modal__col--right {
+    text-align: left;
+  }
+}
