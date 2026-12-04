@@ -1,0 +1,28 @@
+:root {
+  --color-navy-900: #0f2546;
+  --color-navy-800: #16335d;
+  --color-navy-overlay: rgba(22, 51, 93, 0.64);
+  --color-accent-yellow: #fff200;
+  --color-accent-yellow-hover: #f0e400;
+  --color-accent-orange: #f26522;
+  --color-accent-blue: #0d3a82;
+  --color-white: #ffffff;
+  --color-ice-blue: #d6e6fa;
+  --color-text-dark: #111827;
+  --color-text-muted: #4b5563;
+  --color-divider: #d1d5db;
+
+  --font-display: 'Exo 2', 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --container-design-width: 1280px;
+  --navbar-max-width: 1202px;
+  --navbar-side-offset: 39px;
+  --navbar-top-offset: 17px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 12px 32px rgba(9, 22, 43, 0.28);
+}

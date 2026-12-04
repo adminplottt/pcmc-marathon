@@ -1,0 +1,199 @@
+.sponsors {
+  position: relative;
+  width: 100%;
+  min-height: 470px;
+  padding: 28px clamp(16px, 2.75vw, 39px) 42px;
+  background: #08205c;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.sponsors__bg-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.sponsors__card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1203px;
+  min-height: 400px;
+  padding: 43px 32px;
+  background: var(--color-white);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sponsors__heading {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 41px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #08205c;
+}
+
+.sponsors__row-primary {
+  margin-top: 39px;
+  width: 100%;
+  max-width: 899px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 29px;
+  flex-wrap: wrap;
+}
+
+.sponsors__logo {
+  height: 68px;
+  object-fit: contain;
+  flex: none;
+}
+
+.sponsors__logo--dolphin {
+  width: 169px;
+}
+
+.sponsors__logo--tmcv {
+  width: 424px;
+  max-width: 100%;
+}
+
+.sponsors__logo--tatacars {
+  width: 248px;
+}
+
+.sponsors__row-secondary {
+  margin-top: 39px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 67px;
+  flex-wrap: wrap;
+}
+
+.sponsors__partner-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sponsors__partner-box--recovery {
+  min-width: 212px;
+}
+
+.sponsors__partner-box--register {
+  min-width: 220px;
+}
+
+.sponsors__subheading {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #08205c;
+}
+
+.sponsors__partner-logo {
+  margin-top: 25px;
+  object-fit: contain;
+}
+
+.sponsors__partner-logo--recovery {
+  width: 89px;
+  height: 69px;
+}
+
+.sponsors__partner-logo--register {
+  width: 220px;
+  height: 66px;
+}
+
+@media (max-width: 1024px) {
+  .sponsors {
+    min-height: auto;
+    padding: 28px var(--navbar-side-offset);
+  }
+
+  .sponsors__card {
+    min-height: auto;
+    padding: 36px 24px;
+  }
+
+  .sponsors__row-primary {
+    gap: 24px;
+  }
+
+  .sponsors__row-secondary {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sponsors {
+    padding: 24px 16px;
+  }
+
+  .sponsors__card {
+    padding: 28px 16px;
+  }
+
+  .sponsors__heading {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .sponsors__subheading {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .sponsors__partner-box--recovery,
+  .sponsors__partner-box--register {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .sponsors__logo--dolphin {
+    width: min(100%, 140px);
+    height: auto;
+  }
+
+  .sponsors__logo--tmcv {
+    width: min(100%, 280px);
+    height: auto;
+  }
+
+  .sponsors__logo--tatacars {
+    width: min(100%, 200px);
+    height: auto;
+  }
+
+  .sponsors__partner-logo--register {
+    width: min(100%, 190px);
+    height: auto;
+  }
+
+  .sponsors__row-secondary {
+    gap: 28px;
+  }
+}
