@@ -1,9 +1,11 @@
+import { REGISTRATION_URL } from './routes.js';
+
 export const ROUTES_SECTION_CONTENT = Object.freeze({
   heading: 'Your Route to the Finish',
   description:
     "All four marathon routes begin and conclude at DY Patil College, making it the heart of the PCMC Grand Marathon. Whether you're taking on a shorter distance or pushing your limits over a longer run, each route offers a unique running experience. Explore the four routes, find the distance that matches your pace, and get ready to be part of a city-wide celebration of fitness, endurance and community.",
   ctaLabel: 'Register Now',
-  registrationUrl: '#register',
+  registrationUrl: REGISTRATION_URL,
   cardActionLabel: 'View Route',
   routes: [
     {

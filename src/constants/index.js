@@ -1,4 +1,4 @@
-export { ROUTES } from './routes.js';
+export { ROUTES, REGISTRATION_URL } from './routes.js';
 export { HERO_CONTENT } from './heroData.js';
 export { ABOUT_CONTENT } from './aboutData.js';
 export { SPONSORS_CONTENT } from './sponsorsData.js';

@@ -1,3 +1,5 @@
+import { REGISTRATION_URL } from './routes.js';
+
 export const HERO_CONTENT = Object.freeze({
   brandLogoFile: 'PCMC_Marathon_Logo_white(1) 1.png',
   brandLogoAlt: 'PCMC Grand Marathon',
@@ -18,7 +20,7 @@ export const HERO_CONTENT = Object.freeze({
   },
   qrCaption: 'SCAN TO REGISTER',
   ctaLabel: 'Register Now',
-  registrationUrl: '#register',
+  registrationUrl: REGISTRATION_URL,
   crests: [
     {
       id: 'pcmc',

@@ -1,3 +1,5 @@
+import { REGISTRATION_URL } from './routes.js';
+
 export const ABOUT_CONTENT = Object.freeze({
   heading: 'About PCMC Grand Marathon',
   paragraphs: [
@@ -6,6 +8,6 @@ export const ABOUT_CONTENT = Object.freeze({
     'Come, be a part of the PCMC Grand Marathon and join us in moving towards a healthier, fitter and stronger Pimpri-Chinchwad.',
   ],
   ctaLabel: 'Register Now',
-  registrationUrl: '#register',
+  registrationUrl: REGISTRATION_URL,
   videoFile: 'Launch Video.mp4',
 });
