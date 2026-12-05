@@ -13,7 +13,10 @@ export function useScrollProgress(targetRef, expandFraction = 0.72) {
         return;
       }
 
-      if (window.innerWidth <= 1024) {
+      if (
+        window.innerWidth <= 1024 ||
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+      ) {
         setProgress(0);
         return;
       }

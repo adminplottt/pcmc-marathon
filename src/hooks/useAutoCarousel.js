@@ -8,6 +8,10 @@ export function useAutoCarousel(itemCount, intervalMs = 3500) {
       return undefined;
     }
 
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      return undefined;
+    }
+
     const timerId = window.setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % itemCount);
     }, intervalMs);

@@ -52,6 +52,7 @@ function AboutSection() {
               muted
               loop
               playsInline
+              preload="metadata"
               aria-label="PCMC Grand Marathon launch video"
             />
           )}

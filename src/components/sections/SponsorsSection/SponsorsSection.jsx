@@ -36,6 +36,8 @@ function SponsorsSection() {
                 src={logoSrc}
                 alt={sponsor.name}
                 className={`sponsors__logo ${sponsor.variantClass}`}
+                loading="lazy"
+                decoding="async"
               />
             ) : null;
           })}
@@ -55,6 +57,8 @@ function SponsorsSection() {
                     src={logoSrc}
                     alt={partner.name}
                     className={`sponsors__partner-logo ${partner.variantClass}`}
+                    loading="lazy"
+                    decoding="async"
                   />
                 )}
               </div>

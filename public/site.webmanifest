@@ -1,0 +1,20 @@
+{
+  "name": "PCMC Grand Marathon",
+  "short_name": "PCMC Marathon",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16335d",
+  "theme_color": "#08205c",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

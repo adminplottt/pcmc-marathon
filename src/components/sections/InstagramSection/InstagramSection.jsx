@@ -52,6 +52,8 @@ function InstagramSection() {
               src={feedSrc}
               alt={INSTAGRAM_CONTENT.feedImageAlt}
               className="instagram__feed-img"
+              loading="lazy"
+              decoding="async"
             />
           </a>
         )}

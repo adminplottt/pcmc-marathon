@@ -39,6 +39,8 @@ function RoutesSection() {
                       src={mascotSrc}
                       alt={route.label}
                       className={`routes__mascot ${route.variantClass}`}
+                      loading="lazy"
+                      decoding="async"
                     />
                   )}
                 </div>

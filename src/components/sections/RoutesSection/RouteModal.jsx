@@ -1,16 +1,21 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { ROUTES_SECTION_CONTENT } from '@/constants';
 import { getImageAsset } from '@/utils/assets.js';
 import './RouteModal.css';
 
 function RouteModal({ route, onClose }) {
+  const closeButtonRef = useRef(null);
+
   useEffect(() => {
     if (!route) {
       return undefined;
     }
 
+    const previousFocusedElement = document.activeElement;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+
+    closeButtonRef.current?.focus();
 
     const handleKeyDown = (event) => {
       if (event.key === 'Escape') {
@@ -23,6 +28,9 @@ function RouteModal({ route, onClose }) {
     return () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener('keydown', handleKeyDown);
+      if (previousFocusedElement instanceof HTMLElement) {
+        previousFocusedElement.focus();
+      }
     };
   }, [route, onClose]);
 
@@ -45,6 +53,7 @@ function RouteModal({ route, onClose }) {
         onClick={(event) => event.stopPropagation()}
       >
         <button
+          ref={closeButtonRef}
           type="button"
           className="route-modal__close"
           onClick={onClose}
@@ -59,6 +68,7 @@ function RouteModal({ route, onClose }) {
               src={mapSrc}
               alt={`${route.routeTitle} - ${route.distanceLabel} route map`}
               className="route-modal__img"
+              decoding="async"
             />
           )}
         </div>
