@@ -23,6 +23,7 @@ function PlaceholderQrSvg() {
 function HeroSection() {
   const bgSrc = getImageAsset(HERO_CONTENT.backgroundImageFile);
   const mascotSrc = getImageAsset(HERO_CONTENT.mascotImageFile);
+  const wavesSrc = getImageAsset(HERO_CONTENT.wavesImageFile);
   const heroTitleSrc = getImageAsset(HERO_CONTENT.heroTitleImageFile);
   const hashtagSrc = getImageAsset(HERO_CONTENT.hashtagImageFile);
   const eventDateSrc = getImageAsset(HERO_CONTENT.eventDateImageFile);
@@ -30,13 +31,14 @@ function HeroSection() {
 
   const heroStyle = bgSrc
     ? {
-        backgroundImage: `url(${bgSrc})`,
-      }
+      backgroundImage: `url(${bgSrc})`,
+    }
     : undefined;
 
   return (
     <section className="hero" aria-label="PCMC Grand Marathon Hero">
-      <div className="hero__stage" style={heroStyle}>
+      <div className="hero__stage">
+        <div className="hero__bg" style={heroStyle} aria-hidden="true" />
         <div className="hero__canvas">
           <div className="hero__crests" aria-label="Event organizers">
             {HERO_CONTENT.crests.map((crest) => {
@@ -154,46 +156,14 @@ function HeroSection() {
           </div>
         </div>
 
-        <svg
-          className="hero__ribbons"
-          viewBox="0 0 540 290"
-          fill="none"
-          aria-hidden="true"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M0 290C196 248 378 156 540 0V7C382 162 204 252 14 290H0Z"
-            fill="#C7D2E0"
+        {wavesSrc && (
+          <img
+            src={wavesSrc}
+            alt=""
+            aria-hidden="true"
+            className="hero__waves"
           />
-          <path
-            d="M14 290C204 252 382 162 540 7V68C406 184 242 258 68 290H14Z"
-            fill="#F26522"
-          />
-          <path
-            d="M68 290C242 258 406 184 540 68V130C428 214 282 268 122 290H68Z"
-            fill="#FFFFFF"
-          />
-          <path
-            d="M122 290C282 268 428 214 540 130V184C446 242 322 278 186 290H122Z"
-            fill="#0A4191"
-          />
-          <path
-            d="M186 290C322 278 446 242 540 184V212C460 258 354 282 238 290H186Z"
-            fill="#FFFFFF"
-          />
-          <path
-            d="M238 290C354 282 460 258 540 212V244C476 274 392 286 300 290H238Z"
-            fill="#F26522"
-          />
-          <path
-            d="M300 290C392 286 476 274 540 244V276C496 286 442 289 376 290H300Z"
-            fill="#0B3B82"
-          />
-          <path
-            d="M376 290C442 289 496 286 540 276V290H376Z"
-            fill="#FFFFFF"
-          />
-        </svg>
+        )}
       </div>
 
       <div className="hero__sponsors" aria-label="Event partners and sponsors">

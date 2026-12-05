@@ -19,9 +19,20 @@
   width: 100%;
   overflow: hidden;
   background-color: var(--color-navy-800);
+}
+
+.hero__bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -15%;
+  height: 138%;
+  background-color: var(--color-navy-800);
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .hero__canvas {
@@ -35,9 +46,9 @@
   display: flex;
   align-items: center;
   gap: clamp(12px, 1.4vw, 18px);
-  left: 5.39%;
-  top: 13.14%;
-  height: 13.29%;
+  left: 5%;
+  top: 12.5%;
+  height: 13.5%;
   z-index: 3;
 }
 
@@ -75,7 +86,7 @@
   left: 0;
   bottom: 0;
   height: 70.29%;
-  max-width: 46%;
+  max-width: 47.8125%;
   z-index: 2;
   pointer-events: none;
 }
@@ -90,20 +101,21 @@
 
 .hero__right {
   position: absolute;
-  left: 45.78%;
-  width: 48.75%;
-  top: 13.14%;
-  bottom: 9.5%;
+  right: clamp(28px, 5vw, 76px);
+  width: min(49vw, 640px);
+  top: 12.5%;
+  bottom: 7.5%;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: flex-start;
   color: var(--color-white);
   z-index: 3;
 }
 
 .hero__title-wrap {
   width: 100%;
-  height: 27%;
+  max-height: 28%;
   display: flex;
   justify-content: center;
 }
@@ -128,9 +140,9 @@
 }
 
 .hero__hashtag-wrap {
-  width: 47.44%;
-  height: 5.2%;
-  margin-top: 3.6%;
+  width: min(50%, 310px);
+  height: clamp(20px, 3.6vh, 28px);
+  margin-top: clamp(10px, 2vh, 20px);
   display: flex;
   justify-content: center;
 }
@@ -139,7 +151,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  background-color: #6cb4f5;
+  background-color: #7cc0ff;
   -webkit-mask-size: contain;
   mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -163,18 +175,17 @@
   flex-direction: column;
   align-items: center;
   width: 100%;
-  flex: 1 1 auto;
-  min-height: 0;
-  margin-top: 7.2%;
+  margin-top: clamp(16px, 3.4vh, 36px);
+  gap: clamp(16px, 3.2vh, 34px);
 }
 
 .hero__event-row {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 3.4%;
+  gap: clamp(16px, 1.8vw, 24px);
   width: 100%;
-  height: 56%;
+  height: clamp(142px, 23.5vh, 186px);
 }
 
 .hero__date-wrap {
@@ -244,6 +255,7 @@
 .hero__qr-card-img {
   height: 100%;
   width: auto;
+  background: var(--color-white);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
   object-fit: contain;
@@ -284,18 +296,22 @@
 }
 
 .hero__cta-wrap {
-  margin-top: 7.2%;
+  margin-top: 0;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.hero__ribbons {
+.hero__waves {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 42.2%;
-  height: 41.4%;
+  width: 49.77%;
+  height: auto;
+  max-height: 55%;
+  aspect-ratio: 637 / 313;
+  object-fit: contain;
+  object-position: right bottom;
   pointer-events: none;
   z-index: 2;
 }
@@ -312,28 +328,46 @@
 .hero__sponsors-inner {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(150px, 18%) 1fr minmax(170px, 19%);
-  align-items: center;
+  grid-template-columns: minmax(150px, 18.5%) 1fr minmax(170px, 20.5%);
+  align-items: stretch;
   width: 100%;
-  padding: clamp(6px, 1.1vh, 12px) clamp(16px, 2.8vw, 40px);
-  min-height: 76px;
-  height: clamp(76px, 12.83vh, 104px);
+  padding: clamp(8px, 1.2vh, 14px) clamp(16px, 2.5vw, 36px);
+  min-height: 82px;
+  height: clamp(82px, 13.2vh, 106px);
 }
 
 .hero__partner-group {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 4px;
-  padding: 0 clamp(10px, 1.5vw, 24px);
+  justify-content: flex-start;
+  gap: clamp(4px, 0.8vh, 8px);
+  padding: 2px clamp(10px, 1.5vw, 24px) 0;
   height: 100%;
 }
 
 .hero__partner-group--associate {
   position: relative;
-  border-left: 1px solid #000000;
-  border-right: 1px solid #000000;
+  border-left: none;
+  border-right: none;
+}
+
+.hero__partner-group--associate::before,
+.hero__partner-group--associate::after {
+  content: '';
+  position: absolute;
+  top: 14%;
+  bottom: 14%;
+  width: 1px;
+  background-color: #1f2937;
+}
+
+.hero__partner-group--associate::before {
+  left: 0;
+}
+
+.hero__partner-group--associate::after {
+  right: 0;
 }
 
 .hero__partner-heading {
@@ -364,11 +398,12 @@
   align-items: center;
   justify-content: center;
   width: 100%;
+  flex: 1 1 auto;
 }
 
 .hero__partner-logos--associate {
-  justify-content: space-evenly;
-  gap: clamp(12px, 2vw, 32px);
+  justify-content: center;
+  gap: clamp(20px, 3vw, 44px);
 }
 
 .hero__partner-img {
@@ -377,23 +412,23 @@
 }
 
 .hero__partner-img--bse-aarc {
-  max-height: clamp(34px, 5.5vh, 52px);
+  max-height: clamp(40px, 6.4vh, 58px);
 }
 
 .hero__partner-img--dolphin-group {
-  max-height: clamp(36px, 5.8vh, 54px);
+  max-height: clamp(40px, 6.4vh, 58px);
 }
 
 .hero__partner-img--tata-motors {
-  max-height: clamp(28px, 4.4vh, 44px);
+  max-height: clamp(34px, 5.2vh, 48px);
 }
 
 .hero__partner-img--tata-cars {
-  max-height: clamp(22px, 3.6vh, 34px);
+  max-height: clamp(40px, 6.2vh, 56px);
 }
 
 .hero__partner-img--india-running {
-  max-height: clamp(30px, 4.8vh, 44px);
+  max-height: clamp(36px, 5.6vh, 50px);
 }
 
 .hero__partner-wordmark {
@@ -478,6 +513,7 @@
   .hero__title-wrap {
     width: min(100%, 520px);
     height: auto;
+    max-height: none;
   }
 
   .hero__title-img {
@@ -524,9 +560,9 @@
     margin-top: 0;
   }
 
-  .hero__ribbons {
-    width: clamp(190px, 42vw, 320px);
-    height: clamp(105px, 23vw, 176px);
+  .hero__waves {
+    width: clamp(220px, 50vw, 420px);
+    height: auto;
   }
 
   .hero__sponsors-inner {
@@ -551,6 +587,11 @@
     border-top: 1px solid var(--color-divider);
     border-bottom: 1px solid var(--color-divider);
     padding: 16px 0;
+  }
+
+  .hero__partner-group--associate::before,
+  .hero__partner-group--associate::after {
+    display: none;
   }
 
   .hero__partner-logos--associate {

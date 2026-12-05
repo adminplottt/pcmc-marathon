@@ -7,6 +7,7 @@ export const HERO_CONTENT = Object.freeze({
   hashtagImageFile: 'Group 2@3x@2x 2.png',
   backgroundImageFile: 'Bg.png',
   mascotImageFile: 'VEERRUNNINGG 1.png',
+  wavesImageFile: 'DYNAMICWAVES 1.png',
   eventDateImageFile: '10JAN2026 1.png',
   qrCodeImageFile: 'QRCODEILY 1.png',
   titleLine1: 'PCMC GRAND',
@@ -74,7 +75,7 @@ export const HERO_CONTENT = Object.freeze({
     },
     {
       id: 'registration',
-      heading: 'REGISTERATION PARTNERS',
+      heading: 'REGISTRATION PARTNERS',
       partners: [
         {
           id: 'india-running',

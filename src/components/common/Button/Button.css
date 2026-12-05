@@ -57,9 +57,9 @@
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  width: clamp(148px, 13.44vw, 172px);
-  height: clamp(42px, 6.5vh, 52px);
-  padding: 8px 12px;
+  width: 172px;
+  height: 52px;
+  padding: 11px 12px;
   gap: 10px;
   background: var(--color-accent-yellow);
   color: #000000;
@@ -68,12 +68,13 @@
 }
 
 .btn--primary .btn__label {
-  height: auto;
+  min-width: 139px;
+  height: 29px;
   font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
   font-style: normal;
   font-weight: 500;
-  font-size: clamp(18px, 1.875vw, 24px);
-  line-height: 1.2;
+  font-size: 24px;
+  line-height: 29px;
   display: flex;
   align-items: center;
   justify-content: center;
