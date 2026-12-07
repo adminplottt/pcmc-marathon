@@ -164,15 +164,32 @@
 
 @media (max-width: 640px) {
   .btn--nav {
-    width: auto;
-    min-width: 124px;
-    height: 36px;
-    padding: 6px 14px;
-    font-size: 13px;
+    width: 99px;
+    min-width: 99px;
+    height: 32px;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 8px;
   }
 
   .btn--nav .btn__label {
     width: auto;
+    height: auto;
     padding: 0;
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .btn--primary {
+    width: 105px;
+    height: 39px;
+    padding: 11px 12px;
+  }
+
+  .btn--primary .btn__label {
+    min-width: auto;
+    height: auto;
+    font-size: 14px;
+    line-height: 17px;
   }
 }

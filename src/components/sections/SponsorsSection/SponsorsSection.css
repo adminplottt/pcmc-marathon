@@ -139,7 +139,26 @@
   }
 
   .sponsors__row-primary {
-    gap: 24px;
+    flex-wrap: nowrap;
+    gap: clamp(16px, 2.5vw, 29px);
+  }
+
+  .sponsors__logo--dolphin {
+    width: min(19%, 169px);
+    height: auto;
+    max-height: 68px;
+  }
+
+  .sponsors__logo--tmcv {
+    width: min(47%, 424px);
+    height: auto;
+    max-height: 68px;
+  }
+
+  .sponsors__logo--tatacars {
+    width: min(27%, 248px);
+    height: auto;
+    max-height: 68px;
   }
 
   .sponsors__row-secondary {
@@ -172,18 +191,26 @@
     width: 100%;
   }
 
-  .sponsors__logo--dolphin {
-    width: min(100%, 140px);
-    height: auto;
+  .sponsors__row-primary {
+    flex-direction: column;
+    gap: 22px;
   }
 
   .sponsors__logo--tmcv {
+    order: 1;
     width: min(100%, 280px);
     height: auto;
   }
 
   .sponsors__logo--tatacars {
+    order: 2;
     width: min(100%, 200px);
+    height: auto;
+  }
+
+  .sponsors__logo--dolphin {
+    order: 3;
+    width: min(100%, 140px);
     height: auto;
   }
 

@@ -60,3 +60,20 @@
     height: 33px;
   }
 }
+
+@media (max-width: 640px) {
+  .navbar {
+    top: 24px;
+    left: 0;
+    transform: none;
+    width: 100%;
+    height: 32px;
+    padding: 0 20px 0 19px;
+  }
+
+  .navbar__brand,
+  .navbar__logo {
+    width: 93px;
+    height: 23px;
+  }
+}
