@@ -28,6 +28,8 @@ function HeroSection() {
   const hashtagSrc = getImageAsset(HERO_CONTENT.hashtagImageFile);
   const eventDateSrc = getImageAsset(HERO_CONTENT.eventDateImageFile);
   const qrSrc = getImageAsset(HERO_CONTENT.qrCodeImageFile);
+  const poweredBySrc = getImageAsset(HERO_CONTENT.poweredBy.imageFile);
+  const certifiedBySrc = getImageAsset(HERO_CONTENT.certifiedBy.imageFile);
 
   const heroStyle = bgSrc
     ? {
@@ -40,26 +42,56 @@ function HeroSection() {
       <div className="hero__stage">
         <div className="hero__bg" style={heroStyle} aria-hidden="true" />
         <div className="hero__canvas">
-          <div className="hero__crests" aria-label="Event organizers">
-            {HERO_CONTENT.crests.map((crest) => {
-              const crestSrc = getImageAsset(crest.imageFile);
-              return crestSrc ? (
-                <img
-                  key={crest.id}
-                  src={crestSrc}
-                  alt={crest.label}
-                  className={`hero__crest-img ${crest.variantClass || ''}`}
-                />
-              ) : (
-                <div
-                  key={crest.id}
-                  className="hero__crest-badge"
-                  title={crest.label}
-                >
-                  <span>{crest.id === 'pcmc' ? 'PCMC' : 'SPORTS'}</span>
+          <div className="hero__badges-row">
+            <div className="hero__crests" aria-label="Event organizers">
+              {HERO_CONTENT.crests.map((crest) => {
+                const crestSrc = getImageAsset(crest.imageFile);
+                return crestSrc ? (
+                  <img
+                    key={crest.id}
+                    src={crestSrc}
+                    alt={crest.label}
+                    className={`hero__crest-img ${crest.variantClass || ''}`}
+                  />
+                ) : (
+                  <div
+                    key={crest.id}
+                    className="hero__crest-badge"
+                    title={crest.label}
+                  >
+                    <span>{crest.id === 'pcmc' ? 'PCMC' : 'SPORTS'}</span>
+                  </div>
+                );
+              })}
+            </div>
+
+            {poweredBySrc && (
+              <div className="hero__badge-group hero__badge-group--powered">
+                <span className="hero__badge-label">
+                  {HERO_CONTENT.poweredBy.label}
+                </span>
+                <div className="hero__powered-box">
+                  <img
+                    src={poweredBySrc}
+                    alt={HERO_CONTENT.poweredBy.name}
+                    className="hero__powered-img"
+                  />
                 </div>
-              );
-            })}
+              </div>
+            )}
+
+            {certifiedBySrc && (
+              <div className="hero__badge-group hero__badge-group--certified">
+                <span className="hero__badge-label">
+                  {HERO_CONTENT.certifiedBy.label}
+                </span>
+                <img
+                  src={certifiedBySrc}
+                  alt={HERO_CONTENT.certifiedBy.name}
+                  className="hero__certified-img"
+                />
+              </div>
+            )}
           </div>
 
           {mascotSrc && (

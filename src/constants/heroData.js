@@ -36,6 +36,16 @@ export const HERO_CONTENT = Object.freeze({
       variantClass: 'hero__crest-img--sports',
     },
   ],
+  poweredBy: {
+    label: 'POWERED BY',
+    name: 'Kohinoor Group',
+    imageFile: 'Maharashtra Sports and Youth Services Emblem 3.png',
+  },
+  certifiedBy: {
+    label: 'CERTIFIED BY',
+    name: 'World Athletics Certified Measured Course',
+    imageFile: '4th logo.png',
+  },
   partnerGroups: [
     {
       id: 'recovery',
