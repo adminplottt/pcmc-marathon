@@ -48,14 +48,38 @@ export const HERO_CONTENT = Object.freeze({
   },
   partnerGroups: [
     {
-      id: 'recovery',
-      heading: 'RECOVERY PARTNERS',
+      id: 'registration',
+      heading: 'REGISTRATION PARTNERS',
       partners: [
         {
-          id: 'bse-aarc',
-          name: 'BSE AARC',
-          subtitle: 'SPORTS MEDICINE',
-          imageFile: '1stbrandicon.png',
+          id: 'india-running',
+          name: 'INDIA RUNNING',
+          subtitle: '',
+          imageFile: 'indiarunning.png',
+        },
+      ],
+    },
+    {
+      id: 'volunteer',
+      heading: 'VOLUNTEER PARTNERS',
+      partners: [
+        {
+          id: 'symbiosis',
+          name: 'Symbiosis School of Sports Sciences',
+          subtitle: '',
+          imageFile: 'symboisis.png',
+        },
+      ],
+    },
+    {
+      id: 'hydration',
+      heading: 'HYDRATION PARTNERS',
+      partners: [
+        {
+          id: 'bisleri',
+          name: 'Bisleri',
+          subtitle: '',
+          imageFile: 'Bisleri.png',
         },
       ],
     },
@@ -84,14 +108,44 @@ export const HERO_CONTENT = Object.freeze({
       ],
     },
     {
-      id: 'registration',
-      heading: 'REGISTRATION PARTNERS',
+      id: 'energy',
+      heading: 'ENERGY PARTNERS',
       partners: [
         {
-          id: 'india-running',
-          name: 'INDIA RUNNING',
+          id: 'fast',
+          name: 'Fast&Up',
           subtitle: '',
-          imageFile: 'indiarunning.png',
+          imageFile: 'fast.png',
+        },
+      ],
+    },
+    {
+      id: 'recovery',
+      heading: 'RECOVERY PARTNERS',
+      partners: [
+        {
+          id: 'bse-aarc',
+          name: 'BSE AARC',
+          subtitle: 'SPORTS MEDICINE',
+          imageFile: '1stbrandicon.png',
+        },
+      ],
+    },
+    {
+      id: 'end-badges',
+      heading: '',
+      partners: [
+        {
+          id: 'hero-badge-1',
+          name: 'PCMC Partner Crest',
+          subtitle: '',
+          imageFile: '1hero.png',
+        },
+        {
+          id: 'hero-badge-2',
+          name: 'PCMC Police Crest',
+          subtitle: '',
+          imageFile: 'lasthero.png',
         },
       ],
     },

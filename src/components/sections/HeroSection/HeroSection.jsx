@@ -205,11 +205,13 @@ function HeroSection() {
               key={group.id}
               className={`hero__partner-group hero__partner-group--${group.id}`}
             >
-              <p
-                className={`hero__partner-heading hero__partner-heading--${group.id}`}
-              >
-                {group.heading}
-              </p>
+              {group.heading && (
+                <p
+                  className={`hero__partner-heading hero__partner-heading--${group.id}`}
+                >
+                  {group.heading}
+                </p>
+              )}
               <div
                 className={`hero__partner-logos hero__partner-logos--${group.id}`}
               >

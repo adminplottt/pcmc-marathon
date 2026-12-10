@@ -2,6 +2,38 @@ import { SPONSORS_CONTENT } from '@/constants';
 import { getImageAsset } from '@/utils/assets.js';
 import './SponsorsSection.css';
 
+function PartnerGroupRow({ groups, className }) {
+  return (
+    <div className={className}>
+      {groups.map((group) => (
+        <div
+          key={group.id}
+          className={`sponsors__partner-box sponsors__partner-box--${group.id}`}
+        >
+          {group.heading && (
+            <h3 className="sponsors__subheading">{group.heading}</h3>
+          )}
+          <div className={`sponsors__partner-logos sponsors__partner-logos--${group.id}`}>
+            {group.partners.map((partner) => {
+              const logoSrc = getImageAsset(partner.imageFile);
+              return logoSrc ? (
+                <img
+                  key={partner.id}
+                  src={logoSrc}
+                  alt={partner.name}
+                  className={`sponsors__partner-logo ${partner.variantClass}`}
+                  loading="lazy"
+                  decoding="async"
+                />
+              ) : null;
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function SponsorsSection() {
   return (
     <section className="sponsors" aria-labelledby="sponsors-heading">
@@ -23,6 +55,11 @@ function SponsorsSection() {
       </svg>
 
       <div className="sponsors__card">
+        <PartnerGroupRow
+          groups={SPONSORS_CONTENT.topPartners}
+          className="sponsors__row-top"
+        />
+
         <h2 id="sponsors-heading" className="sponsors__heading">
           {SPONSORS_CONTENT.heading}
         </h2>
@@ -43,28 +80,10 @@ function SponsorsSection() {
           })}
         </div>
 
-        <div className="sponsors__row-secondary">
-          {SPONSORS_CONTENT.partnerRows.map((partner) => {
-            const logoSrc = getImageAsset(partner.imageFile);
-            return (
-              <div
-                key={partner.id}
-                className={`sponsors__partner-box sponsors__partner-box--${partner.id}`}
-              >
-                <h3 className="sponsors__subheading">{partner.heading}</h3>
-                {logoSrc && (
-                  <img
-                    src={logoSrc}
-                    alt={partner.name}
-                    className={`sponsors__partner-logo ${partner.variantClass}`}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                )}
-              </div>
-            );
-          })}
-        </div>
+        <PartnerGroupRow
+          groups={SPONSORS_CONTENT.bottomPartners}
+          className="sponsors__row-bottom"
+        />
       </div>
     </section>
   );

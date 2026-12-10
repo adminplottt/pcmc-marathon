@@ -22,8 +22,8 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  min-height: 400px;
-  padding: 43px 32px;
+  min-height: 525px;
+  padding: 59px 32px 48px;
   background: var(--color-white);
   border-radius: var(--radius-sm);
   display: flex;
@@ -31,12 +31,23 @@
   align-items: center;
 }
 
+.sponsors__row-top {
+  width: 100%;
+  max-width: 770px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
 .sponsors__heading {
+  margin-top: 38px;
   font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
   font-style: normal;
   font-weight: 600;
-  font-size: 34px;
-  line-height: 41px;
+  font-size: 20px;
+  line-height: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -45,7 +56,7 @@
 }
 
 .sponsors__row-primary {
-  margin-top: 39px;
+  margin-top: 24px;
   width: 100%;
   max-width: 899px;
   display: flex;
@@ -75,14 +86,15 @@
   width: 248px;
 }
 
-.sponsors__row-secondary {
-  margin-top: 39px;
+.sponsors__row-bottom {
+  margin-top: 42px;
+  width: 100%;
+  max-width: 878px;
+  padding-left: 54px;
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  justify-content: center;
-  gap: 67px;
-  flex-wrap: wrap;
+  justify-content: flex-start;
 }
 
 .sponsors__partner-box {
@@ -91,40 +103,112 @@
   align-items: center;
 }
 
-.sponsors__partner-box--recovery {
-  min-width: 212px;
+.sponsors__partner-box--registration {
+  width: 224px;
 }
 
-.sponsors__partner-box--register {
-  min-width: 220px;
+.sponsors__partner-box--volunteer {
+  width: 299.29px;
+}
+
+.sponsors__partner-box--hydration {
+  width: 187px;
+}
+
+.sponsors__partner-box--energy {
+  width: 209.03px;
+}
+
+.sponsors__partner-box--recovery {
+  width: 188px;
+  margin-left: 69px;
+}
+
+.sponsors__partner-box--end-badges {
+  margin-left: auto;
+  padding-top: 41px;
 }
 
 .sponsors__subheading {
   font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
   font-style: normal;
   font-weight: 400;
-  font-size: 28px;
-  line-height: 33px;
+  font-size: 18px;
+  line-height: 21px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #08205c;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.sponsors__partner-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sponsors__partner-logos--registration {
+  margin-top: 29px;
+  width: 174.69px;
+  height: 53.75px;
+  overflow: hidden;
+}
+
+.sponsors__partner-logos--end-badges {
+  gap: 20px;
 }
 
 .sponsors__partner-logo {
-  margin-top: 25px;
+  margin-top: 29px;
+  width: auto;
   object-fit: contain;
 }
 
-.sponsors__partner-logo--recovery {
-  width: 89px;
-  height: 69px;
+.sponsors__partner-logo--india-running {
+  margin-top: 0;
+  width: 114.76%;
+  max-width: none;
+  height: auto;
+  flex: none;
+  transform: translate(-4.89%, 9.57%);
 }
 
-.sponsors__partner-logo--register {
-  width: 220px;
-  height: 66px;
+.sponsors__partner-logo--symbiosis {
+  width: 299.29px;
+  height: 53.75px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.sponsors__partner-logo--bisleri {
+  width: 106.36px;
+  height: 53.71px;
+}
+
+.sponsors__partner-logo--fast {
+  margin-top: 21px;
+  width: 174.73px;
+  height: 53.76px;
+}
+
+.sponsors__partner-logo--recovery {
+  margin-top: 21px;
+  width: 100.03px;
+  height: 78.32px;
+}
+
+.sponsors__partner-logo--badge-1 {
+  margin-top: 0;
+  width: 101.52px;
+  height: 84.02px;
+}
+
+.sponsors__partner-logo--badge-2 {
+  margin-top: 0;
+  width: 103.18px;
+  height: 77.38px;
 }
 
 @media (max-width: 1024px) {
@@ -135,7 +219,26 @@
 
   .sponsors__card {
     min-height: auto;
-    padding: 36px 24px;
+    padding: 34px 24px;
+  }
+
+  .sponsors__row-top {
+    justify-content: center;
+    gap: clamp(18px, 3.5vw, 36px);
+  }
+
+  .sponsors__partner-box--registration,
+  .sponsors__partner-box--volunteer,
+  .sponsors__partner-box--hydration,
+  .sponsors__partner-box--energy,
+  .sponsors__partner-box--recovery {
+    width: auto;
+    flex: 0 1 auto;
+  }
+
+  .sponsors__subheading {
+    font-size: clamp(13px, 1.8vw, 18px);
+    line-height: 1.2;
   }
 
   .sponsors__row-primary {
@@ -161,53 +264,165 @@
     max-height: 68px;
   }
 
-  .sponsors__row-secondary {
-    gap: 40px;
+  .sponsors__row-bottom {
+    max-width: 100%;
+    padding-left: 0;
+    justify-content: center;
+    gap: clamp(20px, 4vw, 56px);
+  }
+
+  .sponsors__partner-box--recovery {
+    margin-left: 0;
+  }
+
+  .sponsors__partner-box--end-badges {
+    margin-left: 0;
+    padding-top: 30px;
+  }
+
+  .sponsors__partner-logos--registration {
+    width: clamp(115px, 16vw, 150px);
+    height: auto;
+    aspect-ratio: 174.69 / 53.75;
+  }
+
+  .sponsors__partner-logo--india-running {
+    width: 114.76%;
+    height: auto;
+  }
+
+  .sponsors__partner-logo--symbiosis {
+    width: clamp(170px, 24vw, 240px);
+    height: auto;
+    aspect-ratio: 299.29 / 53.75;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .sponsors__partner-logo--bisleri {
+    width: auto;
+    height: 36px;
+  }
+
+  .sponsors__partner-logo--fast {
+    width: auto;
+    height: 36px;
+  }
+
+  .sponsors__partner-logo--recovery {
+    width: 76px;
+    height: 58px;
+  }
+
+  .sponsors__partner-logo--badge-1 {
+    width: 68px;
+    height: 56px;
+  }
+
+  .sponsors__partner-logo--badge-2 {
+    width: 70px;
+    height: 52px;
   }
 }
 
 @media (max-width: 640px) {
   .sponsors {
-    padding: 24px 16px;
+    padding: 24px 14px;
   }
 
   .sponsors__card {
-    padding: 28px 16px;
+    padding: 24px 12px;
+  }
+
+  .sponsors__row-top {
+    order: 1;
+    gap: clamp(8px, 3vw, 18px);
   }
 
   .sponsors__heading {
-    order: 1;
-    margin-top: 0;
-    font-size: 26px;
-    line-height: 32px;
-  }
-
-  .sponsors__subheading {
-    font-size: 22px;
-    line-height: 28px;
-  }
-
-  .sponsors__partner-box--recovery,
-  .sponsors__partner-box--register {
-    min-width: 0;
-    width: 100%;
-  }
-
-  .sponsors__partner-box--recovery {
     order: 2;
     margin-top: 24px;
-  }
-
-  .sponsors__partner-box--register {
-    order: 4;
-    margin-top: 28px;
+    font-size: clamp(16px, 4.5vw, 20px);
+    line-height: 1.25;
   }
 
   .sponsors__row-primary {
     order: 3;
     flex-direction: column;
+    margin-top: 18px;
+    gap: 20px;
+  }
+
+  .sponsors__row-bottom {
+    order: 4;
     margin-top: 24px;
-    gap: 22px;
+    gap: clamp(10px, 3.5vw, 22px);
+  }
+
+  .sponsors__subheading {
+    font-size: clamp(7px, 2.3vw, 11px);
+    line-height: 1.2;
+  }
+
+  .sponsors__partner-logo {
+    margin-top: 10px;
+  }
+
+  .sponsors__partner-box--end-badges {
+    padding-top: 8px;
+  }
+
+  .sponsors__partner-logos--end-badges {
+    gap: 6px;
+  }
+
+  .sponsors__partner-logos--registration {
+    margin-top: 10px;
+    width: clamp(68px, 22vw, 105px);
+    height: auto;
+    aspect-ratio: 174.69 / 53.75;
+  }
+
+  .sponsors__partner-logo--india-running {
+    margin-top: 0;
+    width: 114.76%;
+    height: auto;
+  }
+
+  .sponsors__partner-logo--symbiosis {
+    width: clamp(86px, 28vw, 140px);
+    height: auto;
+    aspect-ratio: 299.29 / 53.75;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .sponsors__partner-logo--bisleri {
+    height: clamp(18px, 5.5vw, 26px);
+  }
+
+  .sponsors__partner-logo--fast {
+    height: clamp(18px, 5.5vw, 26px);
+  }
+
+  .sponsors__partner-logo--recovery {
+    margin-top: 8px;
+    width: auto;
+    height: clamp(28px, 8vw, 40px);
+  }
+
+  .sponsors__partner-logo--badge-1 {
+    margin-top: 0;
+    width: clamp(32px, 9.5vw, 44px);
+    height: clamp(27px, 8vw, 38px);
+  }
+
+  .sponsors__partner-logo--badge-2 {
+    margin-top: 0;
+    width: clamp(33px, 9.8vw, 46px);
+    height: clamp(25px, 7.6vw, 35px);
   }
 
   .sponsors__logo--tmcv {
@@ -226,18 +441,5 @@
     order: 3;
     width: min(100%, 140px);
     height: auto;
-  }
-
-  .sponsors__partner-logo {
-    margin-top: 18px;
-  }
-
-  .sponsors__partner-logo--register {
-    width: min(100%, 190px);
-    height: auto;
-  }
-
-  .sponsors__row-secondary {
-    display: contents;
   }
 }

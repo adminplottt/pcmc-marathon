@@ -77,9 +77,13 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: flex-start;
   gap: clamp(5px, 1vh, 10px);
   height: 100%;
+}
+
+.hero__badge-group--powered {
+  gap: clamp(9px, 1.48vw, 19px);
 }
 
 .hero__badge-label {
@@ -100,17 +104,17 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: clamp(70px, 7.8vw, 100px);
-  height: 78.15%;
-  padding: 8px 7px;
+  width: clamp(48px, 5.3125vw, 68px);
+  height: clamp(45px, 5vw, 64px);
+  padding: clamp(5px, 0.625vw, 8px) clamp(4px, 0.5vw, 6.5px);
   background: var(--color-white);
 }
 
 .hero__powered-img {
   width: 100%;
   height: 100%;
-  max-width: 86px;
-  max-height: 74px;
+  max-width: 55px;
+  max-height: 47px;
   object-fit: contain;
 }
 
@@ -383,47 +387,44 @@
 
 .hero__sponsors-inner {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(150px, 18.5%) 1fr minmax(170px, 20.5%);
+  display: flex;
   align-items: stretch;
+  justify-content: space-between;
   width: 100%;
-  padding: clamp(8px, 1.2vh, 14px) clamp(16px, 2.5vw, 36px);
+  padding: clamp(8px, 1.2vh, 14px) clamp(10px, 1.4vw, 22px);
   min-height: 82px;
   height: clamp(82px, 13.2vh, 106px);
 }
 
 .hero__partner-group {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
   gap: clamp(4px, 0.8vh, 8px);
-  padding: 2px clamp(10px, 1.5vw, 24px) 0;
+  padding: 2px clamp(6px, 0.9vw, 14px) 0;
   height: 100%;
+  flex: 0 1 auto;
 }
 
-.hero__partner-group--associate {
-  position: relative;
-  border-left: none;
-  border-right: none;
-}
-
-.hero__partner-group--associate::before,
-.hero__partner-group--associate::after {
+.hero__partner-group+.hero__partner-group::before {
   content: '';
   position: absolute;
   top: 14%;
   bottom: 14%;
-  width: 1px;
-  background-color: #1f2937;
-}
-
-.hero__partner-group--associate::before {
   left: 0;
+  width: 1px;
+  background-color: #d1d5db;
 }
 
-.hero__partner-group--associate::after {
-  right: 0;
+.hero__partner-group--associate {
+  flex: 1 1 auto;
+}
+
+.hero__partner-group--end-badges {
+  justify-content: center;
+  padding-right: 0;
 }
 
 .hero__partner-heading {
@@ -434,19 +435,23 @@
   justify-content: center;
   text-align: center;
   color: #000000;
+  white-space: nowrap;
 }
 
-.hero__partner-heading--recovery,
-.hero__partner-heading--registration {
+.hero__partner-heading--registration,
+.hero__partner-heading--volunteer,
+.hero__partner-heading--hydration,
+.hero__partner-heading--energy,
+.hero__partner-heading--recovery {
   font-weight: 400;
-  font-size: clamp(11px, 1.05vw, 14px);
-  line-height: 1.2;
+  font-size: clamp(9.5px, 0.94vw, 12px);
+  line-height: 14px;
 }
 
 .hero__partner-heading--associate {
   font-weight: 600;
-  font-size: clamp(13px, 1.4vw, 18px);
-  line-height: 1.2;
+  font-size: clamp(11px, 1.15vw, 15px);
+  line-height: 18px;
 }
 
 .hero__partner-logos {
@@ -459,7 +464,11 @@
 
 .hero__partner-logos--associate {
   justify-content: center;
-  gap: clamp(20px, 3vw, 44px);
+  gap: clamp(12px, 1.6vw, 24px);
+}
+
+.hero__partner-logos--end-badges {
+  gap: 4px;
 }
 
 .hero__partner-img {
@@ -467,24 +476,49 @@
   object-fit: contain;
 }
 
-.hero__partner-img--bse-aarc {
-  max-height: clamp(40px, 6.4vh, 58px);
+.hero__partner-img--india-running {
+  max-height: clamp(26px, 4.2vh, 38px);
+}
+
+.hero__partner-img--symbiosis {
+  max-width: clamp(72px, 7.9vw, 101px);
+  max-height: clamp(32px, 5vh, 51px);
+}
+
+.hero__partner-img--bisleri {
+  max-width: clamp(40px, 4.1vw, 52px);
+  max-height: clamp(20px, 3vh, 26px);
 }
 
 .hero__partner-img--dolphin-group {
-  max-height: clamp(40px, 6.4vh, 58px);
+  max-height: clamp(28px, 4.4vh, 42px);
 }
 
 .hero__partner-img--tata-motors {
-  max-height: clamp(34px, 5.2vh, 48px);
+  max-height: clamp(24px, 3.8vh, 36px);
 }
 
 .hero__partner-img--tata-cars {
-  max-height: clamp(40px, 6.2vh, 56px);
+  max-height: clamp(26px, 4vh, 38px);
 }
 
-.hero__partner-img--india-running {
-  max-height: clamp(36px, 5.6vh, 50px);
+.hero__partner-img--fast {
+  max-width: clamp(58px, 6.2vw, 79px);
+  max-height: clamp(16px, 2.4vh, 21px);
+}
+
+.hero__partner-img--bse-aarc {
+  max-height: clamp(32px, 5vh, 46px);
+}
+
+.hero__partner-img--hero-badge-1 {
+  width: clamp(34px, 3.6vw, 46px);
+  height: clamp(28px, 3vw, 38px);
+}
+
+.hero__partner-img--hero-badge-2 {
+  width: clamp(35px, 3.67vw, 47px);
+  height: clamp(26px, 2.8vw, 35px);
 }
 
 .hero__partner-wordmark {
@@ -533,12 +567,13 @@
     height: auto;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: flex-end;
+    align-items: flex-start;
     gap: 18px 24px;
   }
 
   .hero__crests {
     height: auto;
+    align-self: flex-end;
     justify-content: center;
     gap: 18px;
   }
@@ -556,7 +591,11 @@
 
   .hero__badge-group {
     height: auto;
-    gap: 6px;
+    gap: 8px;
+  }
+
+  .hero__badge-group--powered {
+    gap: 14px;
   }
 
   .hero__badge-label {
@@ -565,9 +604,9 @@
   }
 
   .hero__powered-box {
-    width: 84px;
-    height: 78px;
-    padding: 7px 6px;
+    width: 68px;
+    height: 64px;
+    padding: 8px 6px;
   }
 
   .hero__certified-img {
@@ -652,31 +691,30 @@
 
   .hero__sponsors-inner {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
     min-height: auto;
     height: auto;
     padding: 20px var(--navbar-side-offset);
-    gap: 18px;
+    gap: 18px 24px;
   }
 
   .hero__partner-group {
-    width: 100%;
+    width: auto;
     height: auto;
-    padding: 0;
+    padding: 0 8px;
+  }
+
+  .hero__partner-group+.hero__partner-group::before {
+    display: none;
   }
 
   .hero__partner-group--associate {
-    border-left: none;
-    border-right: none;
-    border-top: 1px solid var(--color-divider);
+    flex-basis: 100%;
+    order: -1;
     border-bottom: 1px solid var(--color-divider);
-    padding: 16px 0;
-  }
-
-  .hero__partner-group--associate::before,
-  .hero__partner-group--associate::after {
-    display: none;
+    padding: 0 0 16px;
   }
 
   .hero__partner-logos--associate {
@@ -706,7 +744,7 @@
   .hero__badges-row {
     flex-wrap: nowrap;
     justify-content: center;
-    align-items: flex-end;
+    align-items: flex-start;
     gap: 10px;
     padding: 0 12px;
   }
@@ -714,6 +752,7 @@
   .hero__crests {
     gap: 8px;
     height: 55px;
+    align-self: flex-end;
   }
 
   .hero__crest-img--pcmc {
@@ -731,15 +770,19 @@
     gap: 4px;
   }
 
+  .hero__badge-group--powered {
+    gap: 7px;
+  }
+
   .hero__badge-label {
     font-size: 9px;
     line-height: 11px;
   }
 
   .hero__powered-box {
-    width: 56px;
-    height: 52px;
-    padding: 4px;
+    width: 46px;
+    height: 43px;
+    padding: 5px 4px;
   }
 
   .hero__certified-img {
@@ -810,78 +853,128 @@
   }
 
   .hero__sponsors-inner {
-    display: grid;
-    grid-template-columns: 18% 1fr 18%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: stretch;
-    min-height: 78px;
-    height: 78px;
-    padding: 10px 8px;
-    gap: 0;
+    min-height: auto;
+    height: auto;
+    padding: 16px 8px 20px;
+    row-gap: 18px;
+    column-gap: 0;
   }
 
   .hero__partner-group {
-    padding: 0 4px;
-    gap: 4px;
+    flex: 0 1 auto;
+    min-width: 0;
+    height: auto;
+    padding: 2px clamp(5px, 2.2vw, 14px);
+    gap: 6px;
     justify-content: flex-start;
   }
 
-  .hero__partner-group--associate {
-    border-top: none;
-    border-bottom: none;
-    padding: 0 8px;
-  }
-
-  .hero__partner-group--associate::before,
-  .hero__partner-group--associate::after {
+  .hero__partner-group--volunteer::before,
+  .hero__partner-group--hydration::before,
+  .hero__partner-group--recovery::before,
+  .hero__partner-group--end-badges::before {
     display: block;
-    top: 8%;
-    bottom: 8%;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 1px;
     background-color: #d1d5db;
   }
 
-  .hero__partner-heading--recovery,
-  .hero__partner-heading--registration {
-    font-size: 7px;
-    line-height: 8.5px;
+  .hero__partner-group--associate {
+    flex: 0 0 100%;
+    order: 0;
+    border-bottom: none;
+    padding: 2px 6px;
+    gap: 8px;
+  }
+
+  .hero__partner-group--end-badges {
+    flex: 0 0 auto;
+    min-width: auto;
+    padding: 2px clamp(8px, 2.6vw, 16px);
+    justify-content: center;
+  }
+
+  .hero__partner-heading--registration,
+  .hero__partner-heading--volunteer,
+  .hero__partner-heading--hydration,
+  .hero__partner-heading--energy,
+  .hero__partner-heading--recovery {
+    font-size: clamp(6.5px, 2.2vw, 10.5px);
+    line-height: 1.2;
   }
 
   .hero__partner-heading--associate {
-    font-size: 10px;
-    line-height: 12px;
-    font-weight: 600;
+    font-size: clamp(11px, 3.2vw, 14px);
+    line-height: 1.25;
+    font-weight: 700;
   }
 
   .hero__partner-logos--associate {
     flex-direction: row;
     flex-wrap: nowrap;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    gap: 6px;
+    gap: clamp(8px, 3vw, 20px);
+  }
+
+  .hero__partner-logos--end-badges {
+    gap: clamp(6px, 2vw, 12px);
+  }
+
+  .hero__partner-img--india-running {
+    max-height: clamp(18px, 5.5vw, 26px);
+  }
+
+  .hero__partner-img--symbiosis {
+    max-width: clamp(64px, 21vw, 96px);
+    max-height: clamp(22px, 6.5vw, 34px);
+  }
+
+  .hero__partner-img--bisleri {
+    max-width: clamp(34px, 11vw, 48px);
+    max-height: clamp(16px, 5vw, 24px);
+  }
+
+  .hero__partner-img--fast {
+    max-width: clamp(50px, 16vw, 72px);
+    max-height: clamp(14px, 4.5vw, 20px);
   }
 
   .hero__partner-img--bse-aarc {
-    max-height: 28px;
+    max-height: clamp(24px, 7vw, 32px);
+  }
+
+  .hero__partner-img--hero-badge-1 {
+    width: clamp(28px, 8.5vw, 38px);
+    height: clamp(24px, 7.2vw, 32px);
+  }
+
+  .hero__partner-img--hero-badge-2 {
+    width: clamp(29px, 8.8vw, 39px);
+    height: clamp(22px, 6.8vw, 30px);
   }
 
   .hero__partner-img--dolphin-group {
     order: 0;
     max-width: 24%;
-    max-height: 20px;
+    max-height: clamp(20px, 6.5vw, 28px);
   }
 
   .hero__partner-img--tata-motors {
     order: 0;
-    max-width: 45%;
-    max-height: 16px;
+    max-width: 44%;
+    max-height: clamp(17px, 5.2vw, 24px);
   }
 
   .hero__partner-img--tata-cars {
     order: 0;
-    max-width: 28%;
-    max-height: 15px;
-  }
-
-  .hero__partner-img--india-running {
-    max-height: 20px;
+    max-width: 26%;
+    max-height: clamp(16px, 4.8vw, 22px);
   }
 }
