@@ -78,20 +78,20 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  gap: clamp(5px, 1vh, 10px);
+  gap: clamp(4px, 1.3vh, 10px);
   height: 100%;
 }
 
 .hero__badge-group--powered {
-  gap: clamp(9px, 1.48vw, 19px);
+  gap: 0;
 }
 
 .hero__badge-label {
   font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
   font-style: normal;
   font-weight: 600;
-  font-size: clamp(11px, 1.25vw, 16px);
-  line-height: 19px;
+  font-size: clamp(11px, min(1.25vw, 2.28vh), 16px);
+  line-height: 1.19;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -104,9 +104,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: clamp(48px, 5.3125vw, 68px);
-  height: clamp(45px, 5vw, 64px);
-  padding: clamp(5px, 0.625vw, 8px) clamp(4px, 0.5vw, 6.5px);
+  height: 53.78%;
+  width: auto;
+  aspect-ratio: 68 / 64;
+  max-width: 68px;
+  max-height: 64px;
+  margin: auto 0;
+  padding: clamp(4px, 0.625vw, 8px) clamp(3px, 0.5vw, 6.5px);
   background: var(--color-white);
 }
 
@@ -606,6 +610,7 @@
   .hero__powered-box {
     width: 68px;
     height: 64px;
+    margin: 0;
     padding: 8px 6px;
   }
 
