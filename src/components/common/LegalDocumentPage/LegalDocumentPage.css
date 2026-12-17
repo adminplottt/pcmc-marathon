@@ -11,7 +11,7 @@
 .legal-doc__title {
   min-height: 36px;
   margin-bottom: var(--legal-doc-title-gap, 35px);
-  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-family: 'SF Pro Display', var(--font-sans);
   font-style: normal;
   font-weight: 500;
   font-size: 30px;
@@ -22,7 +22,7 @@
 .legal-doc__content {
   width: 100%;
   max-width: 1092px;
-  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-family: 'SF Pro Display', var(--font-sans);
   font-style: normal;
   font-weight: 500;
   font-size: 12px;
@@ -40,7 +40,7 @@
 }
 
 .legal-doc__paragraph--bold {
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .legal-doc__intro {
@@ -56,7 +56,7 @@
   font-size: 12px;
   line-height: 14px;
   letter-spacing: 0;
-  font-weight: 600;
+  font-weight: 700;
   color: #000000;
 }
 

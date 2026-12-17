@@ -11,7 +11,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '1. Registration & Payment',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Participants must provide accurate and complete information during registration.',
             'Registration will be confirmed only after successful payment and receipt of confirmation.',
@@ -27,7 +27,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '2. Eligibility & Participation',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Participants must meet the age and eligibility requirements of their selected race category.',
             'Participants are responsible for ensuring they are physically fit to take part in the marathon.',
@@ -42,7 +42,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '3. Race Rules & Regulations',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Every participant must wear their assigned BIB number visibly throughout the race.',
             'BIB numbers are strictly non-transferable.',
@@ -58,7 +58,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '4. Health & Safety',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Participants take part in the marathon voluntarily and at their own responsibility.',
             'Participants should assess their health and fitness before participating.',
@@ -74,7 +74,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '5. Event Schedule & Changes',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'The organisers reserve the right to modify the event schedule, race routes or arrangements when necessary.',
             'The event may be postponed, cancelled or modified due to weather conditions, government regulations, safety concerns or other unforeseen circumstances.',
@@ -88,7 +88,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '6. Refund & Cancellation Policy',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Registration fees are non-refundable once registration is confirmed, except where otherwise announced by the organisers.',
             'Participants who are unable to attend the event will not be entitled to a refund or transfer of registration.',
@@ -102,7 +102,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '7. Photography & Media Consent',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Photographs, videos and other media may be captured during the event.',
             'By participating, runners consent to the use of event-related photographs and videos for promotional, communication and publicity purposes.',
@@ -116,7 +116,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '8. Personal Belongings',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Participants are responsible for their personal belongings during the event.',
             'The organisers are not responsible for loss, theft or damage to personal items.',
@@ -129,7 +129,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: "9. Organisers' Rights",
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'The organisers reserve the right to refuse or cancel registrations in cases of incorrect information, rule violations or misconduct.',
             'The organisers may take necessary decisions to ensure the smooth and safe conduct of the event.',
@@ -143,7 +143,7 @@ export const TERMS_AND_CONDITIONS_CONTENT = Object.freeze({
       heading: '10. Liability & Disclaimer',
       blocks: [
         {
-          type: 'lines',
+          type: 'list',
           items: [
             'Participation in the marathon involves physical activity and associated risks.',
             'Participants acknowledge and accept the inherent risks involved in taking part in the event.',
