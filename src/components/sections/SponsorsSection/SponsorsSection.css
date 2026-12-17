@@ -336,19 +336,20 @@
   }
 
   .sponsors__row-top {
-    order: 1;
+    order: 3;
+    margin-top: 24px;
     gap: clamp(8px, 3vw, 18px);
   }
 
   .sponsors__heading {
-    order: 2;
-    margin-top: 24px;
+    order: 1;
+    margin-top: 0;
     font-size: clamp(16px, 4.5vw, 20px);
     line-height: 1.25;
   }
 
   .sponsors__row-primary {
-    order: 3;
+    order: 2;
     flex-direction: column;
     margin-top: 18px;
     gap: 20px;

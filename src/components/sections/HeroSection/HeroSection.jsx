@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { HERO_CONTENT } from '@/constants';
 import { getImageAsset } from '@/utils/assets.js';
 import Button from '@/components/common/Button';
@@ -201,40 +202,44 @@ function HeroSection() {
       <div className="hero__sponsors" aria-label="Event partners and sponsors">
         <div className="hero__sponsors-inner">
           {HERO_CONTENT.partnerGroups.map((group) => (
-            <div
-              key={group.id}
-              className={`hero__partner-group hero__partner-group--${group.id}`}
-            >
-              {group.heading && (
-                <p
-                  className={`hero__partner-heading hero__partner-heading--${group.id}`}
-                >
-                  {group.heading}
-                </p>
-              )}
+            <Fragment key={group.id}>
               <div
-                className={`hero__partner-logos hero__partner-logos--${group.id}`}
+                className={`hero__partner-group hero__partner-group--${group.id}`}
               >
-                {group.partners.map((partner) => {
-                  const partnerSrc = getImageAsset(partner.imageFile);
-                  return partnerSrc ? (
-                    <img
-                      key={partner.id}
-                      src={partnerSrc}
-                      alt={partner.name}
-                      className={`hero__partner-img hero__partner-img--${partner.id}`}
-                    />
-                  ) : (
-                    <div key={partner.id} className="hero__partner-wordmark">
-                      <span className="hero__partner-name">{partner.name}</span>
-                      {partner.subtitle && (
-                        <span className="hero__partner-sub">{partner.subtitle}</span>
-                      )}
-                    </div>
-                  );
-                })}
+                {group.heading && (
+                  <p
+                    className={`hero__partner-heading hero__partner-heading--${group.id}`}
+                  >
+                    {group.heading}
+                  </p>
+                )}
+                <div
+                  className={`hero__partner-logos hero__partner-logos--${group.id}`}
+                >
+                  {group.partners.map((partner) => {
+                    const partnerSrc = getImageAsset(partner.imageFile);
+                    return partnerSrc ? (
+                      <img
+                        key={partner.id}
+                        src={partnerSrc}
+                        alt={partner.name}
+                        className={`hero__partner-img hero__partner-img--${partner.id}`}
+                      />
+                    ) : (
+                      <div key={partner.id} className="hero__partner-wordmark">
+                        <span className="hero__partner-name">{partner.name}</span>
+                        {partner.subtitle && (
+                          <span className="hero__partner-sub">{partner.subtitle}</span>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
+              {group.id === 'hydration' && (
+                <span className="hero__sponsors-break" aria-hidden="true" />
+              )}
+            </Fragment>
           ))}
         </div>
       </div>
