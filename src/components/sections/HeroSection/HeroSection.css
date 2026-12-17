@@ -395,9 +395,9 @@
   align-items: stretch;
   justify-content: space-between;
   width: 100%;
-  padding: clamp(8px, 1.2vh, 14px) clamp(10px, 1.4vw, 22px);
-  min-height: 82px;
-  height: clamp(82px, 13.2vh, 106px);
+  padding: clamp(8px, 1.2vh, 14px) clamp(8px, 1.2vw, 22px);
+  min-height: 76px;
+  height: clamp(76px, 13.2vh, 106px);
 }
 
 .hero__partner-group {
@@ -407,9 +407,9 @@
   align-items: center;
   justify-content: flex-start;
   gap: clamp(4px, 0.8vh, 8px);
-  padding: 2px clamp(6px, 0.9vw, 14px) 0;
+  padding: 2px clamp(6px, 0.85vw, 14px) 0;
   height: 100%;
-  flex: 0 1 auto;
+  flex: 0 0 auto;
 }
 
 .hero__sponsors-break {
@@ -427,7 +427,7 @@
 }
 
 .hero__partner-group--associate {
-  flex: 1 1 auto;
+  flex: 1 0 auto;
 }
 
 .hero__partner-group--end-badges {
@@ -452,13 +452,13 @@
 .hero__partner-heading--energy,
 .hero__partner-heading--recovery {
   font-weight: 400;
-  font-size: clamp(9.5px, 0.94vw, 12px);
+  font-size: clamp(8.5px, 0.85vw, 12px);
   line-height: 14px;
 }
 
 .hero__partner-heading--associate {
   font-weight: 600;
-  font-size: clamp(11px, 1.15vw, 15px);
+  font-size: clamp(10px, 1.05vw, 15px);
   line-height: 18px;
 }
 
@@ -466,13 +466,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
+  align-self: stretch;
   flex: 1 1 auto;
 }
 
 .hero__partner-logos--associate {
   justify-content: center;
-  gap: clamp(12px, 1.6vw, 24px);
+  gap: clamp(8px, 1.4vw, 24px);
 }
 
 .hero__partner-logos--end-badges {
@@ -485,48 +485,48 @@
 }
 
 .hero__partner-img--india-running {
-  max-height: clamp(26px, 4.2vh, 38px);
+  max-height: clamp(20px, min(2.8vw, 4.2vh), 38px);
 }
 
 .hero__partner-img--symbiosis {
-  max-width: clamp(72px, 7.9vw, 101px);
-  max-height: clamp(32px, 5vh, 51px);
+  max-width: clamp(58px, 7.5vw, 101px);
+  max-height: clamp(24px, min(3.8vw, 5vh), 51px);
 }
 
 .hero__partner-img--bisleri {
-  max-width: clamp(40px, 4.1vw, 52px);
-  max-height: clamp(20px, 3vh, 26px);
+  max-width: clamp(32px, 3.9vw, 52px);
+  max-height: clamp(16px, min(2vw, 3vh), 26px);
 }
 
 .hero__partner-img--dolphin-group {
-  max-height: clamp(28px, 4.4vh, 42px);
+  max-height: clamp(20px, min(3vw, 4.4vh), 42px);
 }
 
 .hero__partner-img--tata-motors {
-  max-height: clamp(24px, 3.8vh, 36px);
+  max-height: clamp(18px, min(2.5vw, 3.8vh), 36px);
 }
 
 .hero__partner-img--tata-cars {
-  max-height: clamp(26px, 4vh, 38px);
+  max-height: clamp(19px, min(2.7vw, 4vh), 38px);
 }
 
 .hero__partner-img--fast {
-  max-width: clamp(58px, 6.2vw, 79px);
-  max-height: clamp(16px, 2.4vh, 21px);
+  max-width: clamp(48px, 5.8vw, 79px);
+  max-height: clamp(14px, min(1.6vw, 2.4vh), 21px);
 }
 
 .hero__partner-img--bse-aarc {
-  max-height: clamp(32px, 5vh, 46px);
+  max-height: clamp(24px, min(3.4vw, 5vh), 46px);
 }
 
 .hero__partner-img--hero-badge-1 {
-  width: clamp(34px, 3.6vw, 46px);
-  height: clamp(28px, 3vw, 38px);
+  width: clamp(26px, 3.3vw, 46px);
+  height: clamp(22px, 2.8vw, 38px);
 }
 
 .hero__partner-img--hero-badge-2 {
-  width: clamp(35px, 3.67vw, 47px);
-  height: clamp(26px, 2.8vw, 35px);
+  width: clamp(27px, 3.4vw, 47px);
+  height: clamp(20px, 2.6vw, 35px);
 }
 
 .hero__partner-wordmark {
@@ -720,7 +720,7 @@
   }
 
   .hero__partner-group--associate {
-    flex-basis: 100%;
+    flex: 0 0 100%;
     order: -1;
     border-bottom: 1px solid var(--color-divider);
     padding: 0 0 16px;
