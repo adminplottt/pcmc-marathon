@@ -6,3 +6,5 @@ export { ROUTES_SECTION_CONTENT } from './routesSectionData.js';
 export { PCMC_SPECIAL_CONTENT } from './pcmcSpecialData.js';
 export { INSTAGRAM_CONTENT } from './instagramData.js';
 export { FOOTER_CONTENT } from './footerData.js';
+export { PRIVACY_POLICY_CONTENT } from './privacyPolicyData.js';
+export { TERMS_AND_CONDITIONS_CONTENT } from './termsAndConditionsData.js';

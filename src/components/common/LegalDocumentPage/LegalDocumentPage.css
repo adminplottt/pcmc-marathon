@@ -1,0 +1,99 @@
+.legal-doc {
+  width: 100%;
+  background-color: var(--color-white);
+}
+
+.legal-doc__container {
+  width: 100%;
+  padding: 42px 34px 64px;
+}
+
+.legal-doc__title {
+  min-height: 36px;
+  margin-bottom: var(--legal-doc-title-gap, 35px);
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 36px;
+  color: #08205c;
+}
+
+.legal-doc__content {
+  width: 100%;
+  max-width: 1092px;
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, var(--font-sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0;
+  color: #000000;
+}
+
+.legal-doc__paragraph {
+  margin: 0;
+}
+
+.legal-doc__paragraph + .legal-doc__paragraph {
+  margin-top: 14px;
+}
+
+.legal-doc__paragraph--bold {
+  font-weight: 600;
+}
+
+.legal-doc__intro {
+  margin-bottom: 28px;
+}
+
+.legal-doc__section {
+  margin-top: 24px;
+}
+
+.legal-doc__section-heading {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0;
+  font-weight: 600;
+  color: #000000;
+}
+
+.legal-doc__lines {
+  margin: 0;
+}
+
+.legal-doc__line {
+  margin: 0;
+}
+
+.legal-doc__list {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  list-style-type: disc;
+}
+
+.legal-doc__section-heading + .legal-doc__list {
+  margin-top: 0;
+}
+
+.legal-doc__list + .legal-doc__paragraph {
+  margin-top: 14px;
+}
+
+.legal-doc__list-item {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .legal-doc__container {
+    padding: 28px 20px 48px;
+  }
+
+  .legal-doc__title {
+    margin-bottom: 24px;
+    font-size: 26px;
+    line-height: 32px;
+  }
+}
