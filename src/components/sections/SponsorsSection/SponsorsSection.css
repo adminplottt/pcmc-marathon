@@ -328,17 +328,29 @@
 
 @media (max-width: 640px) {
   .sponsors {
-    padding: 24px 14px;
+    padding: 24px 10px;
   }
 
   .sponsors__card {
-    padding: 24px 12px;
+    padding: 24px 10px;
   }
 
   .sponsors__row-top {
     order: 3;
     margin-top: 24px;
-    gap: clamp(8px, 3vw, 18px);
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.05fr 1.35fr 0.95fr;
+    align-items: start;
+    gap: 0;
+  }
+
+  .sponsors__partner-box--registration,
+  .sponsors__partner-box--volunteer,
+  .sponsors__partner-box--hydration {
+    width: 100%;
+    min-width: 0;
+    padding: 0 4px;
   }
 
   .sponsors__heading {
@@ -362,7 +374,7 @@
   }
 
   .sponsors__subheading {
-    font-size: clamp(7px, 2.3vw, 11px);
+    font-size: clamp(6px, 2.05vw, 10px);
     line-height: 1.2;
   }
 
@@ -380,7 +392,7 @@
 
   .sponsors__partner-logos--registration {
     margin-top: 10px;
-    width: clamp(68px, 22vw, 105px);
+    width: min(100%, 118px);
     height: auto;
     aspect-ratio: 174.69 / 53.75;
   }
@@ -392,16 +404,18 @@
   }
 
   .sponsors__partner-logo--symbiosis {
-    width: clamp(86px, 28vw, 140px);
+    width: min(100%, 156px);
     height: auto;
-    aspect-ratio: 299.29 / 53.75;
-    max-width: none;
+    aspect-ratio: 404 / 78;
+    max-width: 100%;
     object-fit: cover;
     object-position: center;
   }
 
   .sponsors__partner-logo--bisleri {
-    height: clamp(18px, 5.5vw, 26px);
+    width: clamp(44px, 13vw, 60px);
+    max-width: 100%;
+    height: auto;
   }
 
   .sponsors__partner-logo--fast {
